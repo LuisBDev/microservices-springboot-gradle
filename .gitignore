@@ -1,0 +1,48 @@
+# IDE
+\.idea/
+\.iml
+out/
+
+# Gradle
+\.gradle/
+build/
+!gradle/wrapper/gradle-wrapper\.jar
+!gradle/wrapper/gradle-wrapper\.properties
+
+# Logs
+logs/
+\*.log
+
+# OS
+[Dd]esktop\.ini
+[Tt]humbs\.db
+\.DS_Store
+
+# Java
+\*.class
+\*.jar
+\*.war
+\*.ear
+
+# Spring Boot
+\*.pid
+\*.h2\.db
+\*.mv\.db
+
+# Test reports
+test-results/
+\*.lcov
+
+# Coverage
+\.jacoco/
+jacoco\.exec
+
+# Env / config locales
+\.env
+\.env\.
+application-local\.yml
+application-local\.properties
+
+# Docker
+\.docker/
+\.env\.docker
